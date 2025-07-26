@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 286434b6f2d1b2b41b76a34ba1c1b5d0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - healthUIPrefab: {fileID: 4641120305291019210, guid: 394d5d9846109044b92acb3e1297b2d3, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
